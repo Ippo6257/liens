@@ -328,46 +328,29 @@ body:has(.cta-fixe) .site-footer { padding-bottom: 6rem; }
 }
 
 /* =========================================================
-   Version téléphone : tout en bleu nuit, moins de défilement
+   Version téléphone : clair et simple, moins de défilement
    ========================================================= */
 .raccourcis, .row-titre { display: none; }
 
 @media (max-width: 759px) {
-  body { background: var(--nuit); color: #e9eef6; }
-  main {
-    --creme: #020c20;
-    --creme-2: #0a1830;
-    --encre: #e9eef6;
-    --gris: #8f9bb0;
-    --trait: rgba(233, 238, 246, .12);
-    --accent: var(--accent-clair);
-  }
-  main .sombre { background: #0a1830; --creme: #e9eef6; --nuit: #0a1830; }
-  main .btn, .cta-fixe { background: var(--accent-clair); color: var(--nuit); }
-  main .btn:hover, .cta-fixe:hover { background: #e9eef6; color: var(--nuit); }
-  main .btn-ghost { background: transparent; color: #e9eef6; border: 1px solid rgba(233, 238, 246, .4); }
-  .todo { color: #020c20; }
-  .site-header { border-bottom: 1px solid rgba(233, 238, 246, .1); }
-  .site-footer { border-top: 1px solid rgba(233, 238, 246, .1); }
-
-  /* Accueil : accroche + 4 cases, les longs blocs restent sur ordinateur */
-  .hero { padding: 2rem 0 1.6rem; border-bottom: 0; }
+  /* Accueil : accroche + menu de 4 lignes, les longs blocs restent sur ordinateur */
+  .hero { padding: 2rem 0 1.4rem; border-bottom: 0; }
   .page-accueil .hero .actions .petit { display: none; }
   .page-accueil main > .section:not(.sombre) { display: none; }
   .page-accueil .fin { display: none; }
-  .raccourcis { display: block; padding: 0 0 2rem; }
-  .raccourcis ul { list-style: none; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+  .raccourcis { display: block; padding: 0 0 2.2rem; }
+  .raccourcis ul { list-style: none; margin: 0 auto; padding-top: 0; }
+  .raccourcis li { border-top: 1px solid var(--trait); }
+  .raccourcis li:last-child { border-bottom: 1px solid var(--trait); }
   .raccourcis a {
-    display: flex; flex-direction: column; gap: .35rem; height: 100%;
-    padding: 1rem .95rem 1.1rem; border-radius: 14px; text-decoration: none;
-    background: #0a1830; border: 1px solid rgba(233, 238, 246, .1); color: #e9eef6;
+    display: grid; grid-template-columns: 2rem 1fr 1.2rem; grid-template-rows: auto auto; column-gap: .2rem;
+    padding: .95rem 0; text-decoration: none; color: var(--encre);
   }
-  .raccourcis a:hover, .raccourcis a:focus-visible { border-color: var(--accent-clair); color: #e9eef6; }
-  .raccourcis .num { font: .7rem var(--mono); color: var(--accent-clair); }
-  .raccourcis strong { font-family: var(--serif); font-weight: 400; font-size: 1.35rem; line-height: 1.05; }
-  .raccourcis span:last-child { font-size: .82rem; color: #8f9bb0; line-height: 1.3; }
-  .raccourcis li:last-child a { background: var(--accent-clair); border-color: var(--accent-clair); color: var(--nuit); }
-  .raccourcis li:last-child .num, .raccourcis li:last-child span:last-child { color: var(--nuit); }
+  .raccourcis a::after { content: "→"; grid-column: 3; grid-row: 1 / span 2; align-self: center; color: var(--accent); }
+  .raccourcis .num { grid-row: 1 / span 2; align-self: center; font: .72rem var(--mono); color: var(--gris); }
+  .raccourcis strong { font-weight: 500; font-size: 1.05rem; line-height: 1.3; }
+  .raccourcis span:last-child { grid-column: 2; font-size: .86rem; color: var(--gris); line-height: 1.35; }
+  .raccourcis a:hover strong, .raccourcis a:focus-visible strong { color: var(--accent); }
 
   /* Services et étapes : une ligne par point, on touche pour ouvrir */
   .js .rows.pliables .row { padding: 0; }
@@ -376,7 +359,7 @@ body:has(.cta-fixe) .site-footer { padding-bottom: 6rem; }
     width: 100%; padding: 1.1rem 0; background: none; border: 0; color: inherit; text-align: left; cursor: pointer; font: inherit;
   }
   .js .rows.pliables .row-titre h3 { font-size: 1.45rem; margin: 0; }
-  .js .rows.pliables .row-titre::after { content: "+"; font-family: var(--mono); color: var(--accent-clair); text-align: right; }
+  .js .rows.pliables .row-titre::after { content: "+"; font-family: var(--mono); color: var(--accent); text-align: right; }
   .js .rows.pliables .row.ouvert .row-titre::after { content: "–"; }
   .js .rows.pliables .row > .row-num, .js .rows.pliables .row > .side { display: none; }
   .js .rows.pliables .row:not(.ouvert) > .detail { display: none; }
