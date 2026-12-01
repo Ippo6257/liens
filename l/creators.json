@@ -1,0 +1,13 @@
+{
+  "lea": {
+    "nom": "Léa",
+    "bio": "Photo, voyages et café trop serré.",
+    "photo": "img/lea.webp",
+    "couleur": "#c9a27a",
+    "liens": [
+      { "libelle": "Mon espace privé", "url": "[URL_LIEN_1]" },
+      { "libelle": "Mon Instagram", "url": "https://www.instagram.com/[PSEUDO]" },
+      { "libelle": "Mon TikTok", "url": "https://www.tiktok.com/@[PSEUDO]" }
+    ]
+  }
+}
