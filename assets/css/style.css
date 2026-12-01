@@ -180,6 +180,8 @@ h1 em, h2 em { color: var(--accent); }
   font-family: var(--mono); font-size: .92rem; line-height: 1.8;
 }
 .calcul b { font-weight: 400; color: var(--accent); }
+.calcul p { display: flex; justify-content: space-between; gap: 1rem; margin: 0; padding: .15rem 0; border-bottom: 1px dotted rgba(127, 140, 160, .35); }
+.calcul p:last-child { border-bottom: 0; font-weight: 500; }
 
 /* Pull quote */
 .pull {

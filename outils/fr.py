@@ -65,26 +65,10 @@ ACCUEIL = hero("Gestion de créatrices", "Tu crées.<br><em>On gère</em> le res
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap moi">
-    <figure class="reveal">
-      <img src="@@root@@assets/img/manager.webp" alt="[À REMPLIR : prénom du manager]" width="800" height="1000" loading="lazy" decoding="async">
-      <figcaption>[À REMPLIR : ta photo, en WebP, 800 × 1000 px]</figcaption>
-    </figure>
-    <div class="prose reveal">
-      <p class="kicker">03 / Qui te répond</p>
-      <p class="pull">« Je préfère gérer peu de comptes, et bien. »</p>
-      <p class="todo" style="display:inline-block;margin-top:.8rem">[À REMPLIR : phrase d'exemple, remplace-la par la tienne]</p>
-      <p style="margin-top:1.5rem"><span class="todo">[À REMPLIR]</span> Deux ou trois phrases sur toi : ton prénom, depuis quand tu fais ce métier, pourquoi tu as monté l'agence. Pas de CV, juste ce qu'une créatrice a envie de savoir avant de t'appeler.</p>
-      <p class="note">Les avis de créatrices viendront ici, quand on aura leur accord pour les publier.</p>
-    </div>
-  </div>
-</section>
-
 <section class="section sombre">
   <div class="wrap cols cols-inv">
     <div class="reveal">
-      <p class="kicker">04 / Ce qu'on ne fera jamais</p>
+      <p class="kicker">03 / Ce qu'on ne fera jamais</p>
       <h2>Ton compte reste <em>à toi</em>.</h2>
     </div>
     <div class="prose reveal">
@@ -126,7 +110,7 @@ SERVICES = hero("02 / Services", "Ce qu'on fait,<br><em>concrètement</em>.",
     <div class="prose reveal">
       <h2>Tout est <em>visible</em> de ton côté.</h2>
       <p>Tu gardes tes accès. Tu peux te connecter quand tu veux, voir les messages, les ventes et les publications. On ne change jamais ton mot de passe sans te prévenir.</p>
-      <p>Pour échanger au quotidien, on utilise ''' + todo("[À REMPLIR : Telegram, WhatsApp…]") + '''. Tes fichiers sont dans un dossier partagé auquel seules les personnes qui bossent sur ton compte ont accès.</p>
+      <p>Pour échanger au quotidien, on utilise Instagram ou WhatsApp, comme tu préfères. Tes fichiers sont dans un dossier partagé auquel seules les personnes qui bossent sur ton compte ont accès.</p>
     </div>
   </div>
 </section>
@@ -139,9 +123,9 @@ METHODE = hero("03 / Comment on travaille", "Du premier échange<br>au <em>premi
   <div class="wrap">
     <div class="section-head reveal"><p class="kicker">Les étapes</p></div>''' + rows_list([
   etape("01", "Le premier échange", "<p>Un appel vidéo ou vocal, caméra coupée si tu préfères, ou simplement par message : l'appel n'est pas obligatoire. Tu nous racontes où tu en es, on t'explique comment on bosse. Tu ne t'engages à rien.</p>", "comme tu veux", D),
-  etape("02", "L'audit du compte", "<p>Si tu as déjà un compte, on regarde tes chiffres, tes prix et tes réseaux. On te renvoie un document simple : ce qui marche, ce qu'on changerait, ce qu'on peut raisonnablement viser.</p><p>Pas de promesse chiffrée. On te dira aussi si on pense ne pas pouvoir t'aider.</p>", todo("[À REMPLIR]"), D),
+  etape("02", "L'audit du compte", "<p>Si tu as déjà un compte, on regarde tes chiffres, tes prix et tes réseaux. On te renvoie un document simple : ce qui marche, ce qu'on changerait, ce qu'on peut raisonnablement viser.</p><p>Pas de promesse chiffrée. On te dira aussi si on pense ne pas pouvoir t'aider.</p>", "48 heures", D),
   etape("03", "Le contrat", "<p>On t'envoie le contrat avant de signer, tu prends le temps de le lire, de le faire relire et de poser tes questions. La commission, la durée et la résiliation sont écrites noir sur blanc.</p><p>On vérifie ton identité et ton âge à cette étape.</p>", "le temps qu'il te faut", D),
-  etape("04", "L'onboarding", "<p>On remplit ensemble ton guide : ce que tu montres, ce que tu ne montres jamais, ton ton, tes horaires, les pays à bloquer si tu veux éviter d'être reconnue. On met en place les accès et le dossier partagé.</p>", todo("[À REMPLIR]"), D),
+  etape("04", "L'onboarding", "<p>On remplit ensemble ton guide : ce que tu montres, ce que tu ne montres jamais, ton ton, tes horaires, les pays à bloquer si tu veux éviter d'être reconnue. On met en place les accès et le dossier partagé.</p>", "2 à 3 jours", D),
   etape("05", "Le premier mois", "<p>On démarre les publications et les messages. Point chaque semaine pendant ce mois-là, parce que c'est là qu'on ajuste le plus. À la fin, bilan honnête : on continue, on change des choses, ou on s'arrête.</p>", "4 semaines", D),
 ]) + '''
   </div>
@@ -155,12 +139,13 @@ METHODE = hero("03 / Comment on travaille", "Du premier échange<br>au <em>premi
     </div>
     <div class="prose reveal">
       <h2>On gagne de l'argent <em>quand tu en gagnes</em>.</h2>
-      <p>On prend <span class="todo">[À REMPLIR] %</span> de ce que tu touches réellement, c'est-à-dire après la part que garde la plateforme (20 % sur OnlyFans). Pas de frais d'entrée, pas d'abonnement à nous payer. <span class="todo">[À VALIDER]</span></p>
+      <p>On prend <strong>40 %</strong> de ce que tu touches réellement, c'est-à-dire après la part que garde la plateforme (20 % sur OnlyFans). Pas de frais d'entrée, pas d'abonnement à nous payer.</p>
       <div class="calcul">
-        Tes abonnés dépensent ........ 100 €<br>
-        La plateforme garde ........... 20 €<br>
-        Tu touches .................... 80 €<br>
-        Notre part .......... 80 € × <b>[À REMPLIR] %</b>
+        <p><span>Tes abonnés dépensent</span><span>100 €</span></p>
+        <p><span>La plateforme garde</span><span>20 €</span></p>
+        <p><span>Tu touches</span><span>80 €</span></p>
+        <p><span>Notre part (40 %)</span><span><b>32 €</b></span></p>
+        <p><span>Il te reste</span><span>48 €</span></p>
       </div>
       <p style="margin-top:1.2rem">L'argent arrive sur ton compte bancaire. On t'envoie une facture au début de chaque mois avec le détail du calcul, et tu peux vérifier chaque ligne dans ton tableau de bord.</p>
       <p>Le pourcentage est le même pour tout le monde au même niveau de service. Si on te propose autre chose, c'est écrit dans le contrat.</p>
@@ -189,9 +174,9 @@ FAQ = hero("04 / FAQ", "Les questions<br>qu'on nous <em>pose vraiment</em>.",
  ("Est-ce que je dois signer un contrat ?",
   "Oui, toujours. C'est ce qui te protège : la commission, la durée, ce qu'on fait et comment arrêter y sont écrits. Tu le reçois avant de signer et tu peux le faire relire par qui tu veux."),
  ("Je m'engage pour combien de temps ?",
-  "Le contrat dure " + todo("[À REMPLIR]") + ". On te propose d'abord le premier mois comme période test : à la fin, on fait le bilan ensemble et chacune des deux parties peut décider d'arrêter."),
+  "Le contrat dure 3 mois, renouvelable. On te propose d'abord le premier mois comme période test : à la fin, on fait le bilan ensemble et chacune des deux parties peut décider d'arrêter."),
  ("Comment j'arrête si ça ne me convient plus ?",
-  "Tu nous envoies un message écrit (par mail). Le préavis est de " + todo("[À REMPLIR]") + ". Pendant ce temps on te rend tous tes accès, on change les mots de passe avec toi et on supprime tes fichiers chez nous. Pas de pénalité cachée."),
+  "Tu nous envoies un message écrit (par mail). Tu n'as aucun préavis à respecter : ce message suffit. On te rend tous tes accès, on change les mots de passe avec toi et on supprime tes fichiers chez nous. Pas de pénalité cachée. Si c'est nous qui arrêtons, on continue de gérer ton compte pendant 30 jours pour te laisser le temps de t'organiser."),
  ("Je peux rester anonyme ?",
   "Oui. Beaucoup de créatrices ne montrent jamais leur visage. On adapte la stratégie : cadrages, pseudo, blocage de pays ou de régions, réseaux séparés de ta vie perso. Ce site ne mentionne aucune créatrice sans accord écrit."),
  ("Qui a accès à mon compte ?",
@@ -201,7 +186,7 @@ FAQ = hero("04 / FAQ", "Les questions<br>qu'on nous <em>pose vraiment</em>.",
  ("Quelqu'un répond à mes abonnés à ma place ?",
   "Si tu le veux, oui, en suivant le guide qu'on écrit avec toi. Tu peux aussi garder les messages pour toi et ne nous confier que le reste. Tu peux relire toutes les conversations."),
  ("Je dois payer quelque chose avant de commencer ?",
-  "Non. On est payés uniquement sur ce que tu gagnes. Si quelqu'un te demande de l'argent avant de commencer, méfie-toi, chez nous comme ailleurs. " + todo("[À VALIDER]")),
+  "Non. On est payés uniquement sur ce que tu gagnes. Si quelqu'un te demande de l'argent avant de commencer, méfie-toi, chez nous comme ailleurs."),
 ]) + '''
   </div>
 </section>
@@ -231,16 +216,14 @@ LEGAL = hero("Le légal", "Mentions légales<br>&amp; <em>confidentialité</em>.
   "La version courte et lisible. Si quelque chose n'est pas clair, écris-nous.") + '''
 <section class="section">
   <div class="wrap cols">
-    <div><p class="note">Mis à jour le <span class="todo">[À REMPLIR : date]</span></p></div>
+    <div><p class="note">Mis à jour le 1er décembre 2026</p></div>
     <div class="prose legal">
       <h2>Mentions légales</h2>
       <h3>Qui édite ce site</h3>
-      <p><span data-c="nom">[NOM_AGENCE]</span>, <span class="todo">[À REMPLIR : forme juridique, ex. SRL ou personne physique]</span><br>
-      Numéro d'entreprise : <span class="todo">[À REMPLIR]</span><br>
-      Numéro de TVA : <span class="todo">[À REMPLIR]</span><br>
-      Adresse : <span class="todo">[À REMPLIR]</span><br>
+      <p>Éditeur : <span data-c="nom">[NOM_AGENCE]</span><br>
       Contact : <a href="#" data-lien="email" data-c="email">[EMAIL]</a><br>
-      Responsable de la publication : <span class="todo">[À REMPLIR]</span></p>
+      Responsable de la publication : <span data-c="nom">[NOM_AGENCE]</span></p>
+      <!-- À ajouter dès l'enregistrement : forme juridique, numéro d'entreprise, TVA, adresse -->
       <h3>Qui héberge ce site</h3>
       <p>GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
       <h3>Contenu</h3>
@@ -249,11 +232,11 @@ LEGAL = hero("Le légal", "Mentions légales<br>&amp; <em>confidentialité</em>.
       <h2 id="@@#privacy@@">Politique de confidentialité</h2>
       <p>On applique le RGPD (règlement européen sur la protection des données) et la loi applicable en matière de protection des données. En clair :</p>
       <h3>Ce qu'on collecte</h3>
-      <p>Uniquement ce que tu nous donnes dans le formulaire de candidature ou par message : ton prénom ou pseudo, tes moyens de contact, les liens vers tes comptes et tes réponses aux questions. Ce site n'utilise ni cookies publicitaires ni outil de mesure d'audience. Il retient seulement ta langue dans ton navigateur, pour ne pas te la redemander. <span class="todo">[À VALIDER si tu ajoutes un outil de stats]</span></p>
+      <p>Uniquement ce que tu nous donnes dans le formulaire de candidature ou par message : ton prénom ou pseudo, tes moyens de contact, les liens vers tes comptes et tes réponses aux questions. Ce site n'utilise ni cookies publicitaires ni outil de mesure d'audience. Il retient seulement ta langue dans ton navigateur, pour ne pas te la redemander.</p>
       <h3>Pourquoi</h3>
       <p>Pour étudier ta candidature et te recontacter. C'est ta demande qui nous y autorise (mesures précontractuelles). On ne vend rien, on ne partage rien à des fins commerciales.</p>
       <h3>Combien de temps</h3>
-      <p>Si on ne travaille pas ensemble, on supprime ta candidature au bout de <span class="todo">[À REMPLIR : ex. 6 mois]</span>. Si on travaille ensemble, tes données sont gardées le temps du contrat, puis le temps imposé par la loi pour la comptabilité.</p>
+      <p>Si on ne travaille pas ensemble, on supprime ta candidature au bout de 3 mois. Si on travaille ensemble, tes données sont gardées le temps du contrat, puis le temps imposé par la loi pour la comptabilité.</p>
       <h3>Qui d'autre les voit</h3>
       <p>Le formulaire est géré par Google Forms (Google), qui stocke les réponses pour nous. Les polices de caractères du site sont chargées depuis Google Fonts, ce qui transmet ton adresse IP à Google. Ce site est hébergé par GitHub. Ces prestataires ont leur propre politique de confidentialité.</p>
       <h3>Tes droits</h3>

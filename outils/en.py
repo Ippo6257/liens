@@ -65,26 +65,10 @@ ACCUEIL = hero("Creator management", "You create.<br><em>We handle</em> the rest
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap moi">
-    <figure class="reveal">
-      <img src="@@root@@assets/img/manager.webp" alt="[À REMPLIR : prénom du manager]" width="800" height="1000" loading="lazy" decoding="async">
-      <figcaption>[À REMPLIR : ta photo, en WebP, 800 × 1000 px]</figcaption>
-    </figure>
-    <div class="prose reveal">
-      <p class="kicker">03 / Who you'll talk to</p>
-      <p class="pull">“I'd rather manage a few accounts, and do it well.”</p>
-      <p class="todo" style="display:inline-block;margin-top:.8rem">[À REMPLIR : phrase d'exemple, remplace-la par la tienne]</p>
-      <p style="margin-top:1.5rem"><span class="todo">[À REMPLIR]</span> Two or three sentences about you: your first name, how long you've done this, why you started the agency. Not a CV, just what a creator wants to know before calling you.</p>
-      <p class="note">Creator reviews will go here, once they agree to have them published.</p>
-    </div>
-  </div>
-</section>
-
 <section class="section sombre">
   <div class="wrap cols cols-inv">
     <div class="reveal">
-      <p class="kicker">04 / What we'll never do</p>
+      <p class="kicker">03 / What we'll never do</p>
       <h2>Your account stays <em>yours</em>.</h2>
     </div>
     <div class="prose reveal">
@@ -126,7 +110,7 @@ SERVICES = hero("02 / Services", "What we do,<br><em>in practice</em>.",
     <div class="prose reveal">
       <h2>Everything is <em>visible</em> on your side.</h2>
       <p>You keep your logins. You can sign in whenever you want and see messages, sales and posts. We never change your password without telling you.</p>
-      <p>For day-to-day chat we use ''' + todo("[À REMPLIR : Telegram, WhatsApp…]") + '''. Your files sit in a shared folder that only the people working on your account can open.</p>
+      <p>For day-to-day chat we use Instagram or WhatsApp, whichever you prefer. Your files sit in a shared folder that only the people working on your account can open.</p>
     </div>
   </div>
 </section>
@@ -139,9 +123,9 @@ METHODE = hero("03 / How we work", "From the first chat<br>to the <em>first mont
   <div class="wrap">
     <div class="section-head reveal"><p class="kicker">The steps</p></div>''' + rows_list([
   etape("01", "The first chat", "<p>A video or voice call, camera off if you prefer, or simply by message: the call isn't required. You tell us where you're at, we explain how we work. No commitment.</p>", "your choice", D),
-  etape("02", "Account audit", "<p>If you already have an account, we look at your numbers, prices and socials. We send back a simple document: what works, what we'd change, what's realistic to aim for.</p><p>No promised figures. We'll also tell you if we don't think we can help.</p>", todo("[À REMPLIR]"), D),
+  etape("02", "Account audit", "<p>If you already have an account, we look at your numbers, prices and socials. We send back a simple document: what works, what we'd change, what's realistic to aim for.</p><p>No promised figures. We'll also tell you if we don't think we can help.</p>", "48 hours", D),
   etape("03", "The contract", "<p>We send you the contract before you sign, so you can read it, have someone check it and ask questions. Commission, length and how to end it are all in writing.</p><p>We verify your identity and age at this stage.</p>", "as long as you need", D),
-  etape("04", "Onboarding", "<p>We fill in your guide together: what you show, what you never show, your tone, your hours, which countries to block if you don't want to be recognised. We set up access and the shared folder.</p>", todo("[À REMPLIR]"), D),
+  etape("04", "Onboarding", "<p>We fill in your guide together: what you show, what you never show, your tone, your hours, which countries to block if you don't want to be recognised. We set up access and the shared folder.</p>", "2 to 3 days", D),
   etape("05", "The first month", "<p>We start posting and messaging. Weekly check-ins during that month, because that's when we adjust the most. At the end, an honest review: we carry on, change things, or stop.</p>", "4 weeks", D),
 ]) + '''
   </div>
@@ -155,12 +139,13 @@ METHODE = hero("03 / How we work", "From the first chat<br>to the <em>first mont
     </div>
     <div class="prose reveal">
       <h2>We make money <em>when you do</em>.</h2>
-      <p>We take <span class="todo">[À REMPLIR] %</span> of what you actually receive, meaning after the platform's cut (20% on OnlyFans). No joining fee, no subscription to pay us. <span class="todo">[À VALIDER]</span></p>
+      <p>We take <strong>40%</strong> of what you actually receive, meaning after the platform's cut (20% on OnlyFans). No joining fee, no subscription to pay us.</p>
       <div class="calcul">
-        Your fans spend ............. €100<br>
-        The platform keeps ........... €20<br>
-        You receive .................. €80<br>
-        Our share ......... €80 × <b>[À REMPLIR] %</b>
+        <p><span>Your fans spend</span><span>€100</span></p>
+        <p><span>The platform keeps</span><span>€20</span></p>
+        <p><span>You receive</span><span>€80</span></p>
+        <p><span>Our share (40%)</span><span><b>€32</b></span></p>
+        <p><span>You keep</span><span>€48</span></p>
       </div>
       <p style="margin-top:1.2rem">The money goes into your bank account. We send you an invoice at the start of each month showing the calculation, and you can check every line in your dashboard.</p>
       <p>The percentage is the same for everyone at the same level of service. If we offer you something different, it's in the contract.</p>
@@ -189,9 +174,9 @@ FAQ = hero("04 / FAQ", "The questions<br>we <em>actually get</em>.",
  ("Do I have to sign a contract?",
   "Yes, always. That's what protects you: commission, length, what we do and how to stop are all written down. You get it before signing and can have anyone you like look it over."),
  ("How long am I committed for?",
-  "The contract runs for " + todo("[À REMPLIR]") + ". The first month works as a trial: at the end we review it together and either side can decide to stop."),
+  "The contract runs for 3 months, renewable. The first month works as a trial: at the end we review it together and either side can decide to stop."),
  ("How do I stop if it's not working for me?",
-  "Send us a written message (by email). The notice period is " + todo("[À REMPLIR]") + ". During that time we hand back all your access, change passwords with you and delete your files on our side. No hidden penalties."),
+  "Send us a written message (by email). There is no notice period for you: that message is enough. We hand back all your access, change passwords with you and delete your files on our side. No hidden penalties. If we are the ones ending it, we keep managing your account for 30 days so you have time to get organised."),
  ("Can I stay anonymous?",
   "Yes. Lots of creators never show their face. We adapt the strategy: framing, username, blocking countries or regions, socials kept apart from your personal life. This site never mentions a creator without written consent."),
  ("Who has access to my account?",
@@ -201,7 +186,7 @@ FAQ = hero("04 / FAQ", "The questions<br>we <em>actually get</em>.",
  ("Will someone reply to my fans for me?",
   "If you want, yes, following the guide we write with you. You can also keep the messages yourself and hand us everything else. You can read every conversation."),
  ("Do I pay anything before we start?",
-  "No. We only get paid on what you earn. If anyone asks you for money upfront, be careful, with us or anywhere else. " + todo("[À VALIDER]")),
+  "No. We only get paid on what you earn. If anyone asks you for money upfront, be careful, with us or anywhere else."),
 ]) + '''
   </div>
 </section>
@@ -231,16 +216,14 @@ LEGAL = hero("The legal bit", "Legal notice<br>&amp; <em>privacy</em>.",
   "The short, readable version. If anything's unclear, message us.") + '''
 <section class="section">
   <div class="wrap cols">
-    <div><p class="note">Last updated <span class="todo">[À REMPLIR : date]</span></p></div>
+    <div><p class="note">Last updated 1 December 2026</p></div>
     <div class="prose legal">
       <h2>Legal notice</h2>
       <h3>Who publishes this site</h3>
-      <p><span data-c="nom">[NOM_AGENCE]</span>, <span class="todo">[À REMPLIR : forme juridique, ex. SRL ou personne physique]</span><br>
-      Company number: <span class="todo">[À REMPLIR]</span><br>
-      VAT number: <span class="todo">[À REMPLIR]</span><br>
-      Address: <span class="todo">[À REMPLIR]</span><br>
-      Contact: <a href="#" data-lien="email" data-c="email">[EMAIL]</a><br>
-      Publication manager: <span class="todo">[À REMPLIR]</span></p>
+      <p>Publisher : <span data-c="nom">[NOM_AGENCE]</span><br>
+      Contact : <a href="#" data-lien="email" data-c="email">[EMAIL]</a><br>
+      Publication manager : <span data-c="nom">[NOM_AGENCE]</span></p>
+      <!-- À ajouter dès l'enregistrement : forme juridique, numéro d'entreprise, TVA, adresse -->
       <h3>Who hosts this site</h3>
       <p>GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
       <h3>Content</h3>
@@ -249,11 +232,11 @@ LEGAL = hero("The legal bit", "Legal notice<br>&amp; <em>privacy</em>.",
       <h2 id="@@#privacy@@">Privacy policy</h2>
       <p>We follow the GDPR (the EU data protection regulation) and the applicable data protection law. In plain terms:</p>
       <h3>What we collect</h3>
-      <p>Only what you give us in the application form or by message: your first name or username, how to reach you, links to your accounts and your answers. This site uses no advertising cookies and no analytics. It only remembers your language in your browser, so it doesn't ask again. <span class="todo">[À VALIDER si tu ajoutes un outil de stats]</span></p>
+      <p>Only what you give us in the application form or by message: your first name or username, how to reach you, links to your accounts and your answers. This site uses no advertising cookies and no analytics. It only remembers your language in your browser, so it doesn't ask again.</p>
       <h3>Why</h3>
       <p>To review your application and get back to you. Your request is what allows us to do this (pre-contractual steps). We don't sell anything or share anything for marketing.</p>
       <h3>How long</h3>
-      <p>If we don't work together, we delete your application after <span class="todo">[À REMPLIR : ex. 6 mois]</span>. If we do, your data is kept for the length of the contract, then for as long as accounting law requires.</p>
+      <p>If we don't work together, we delete your application after 3 months. If we do, your data is kept for the length of the contract, then for as long as accounting law requires.</p>
       <h3>Who else sees it</h3>
       <p>The form runs on Google Forms (Google), which stores answers for us. The site's fonts load from Google Fonts, which sends your IP address to Google. The site is hosted by GitHub. Each provider has its own privacy policy.</p>
       <h3>Your rights</h3>
