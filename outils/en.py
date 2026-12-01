@@ -158,7 +158,7 @@ METHODE = hero("03 / How we work", "From the first chat<br>to the <em>first mont
     <div class="reveal"><p class="kicker">Confidentiality</p></div>
     <div class="prose reveal">
       <h2>Your real name stays private.</h2>
-      <p>Only the people working on your account know who you are. They sign a confidentiality agreement. We never talk about you to other creators, and we never feature you on this site without your written consent.</p>
+      <p>Only the people working on your account know who you are. They sign a confidentiality agreement. Your real name and personal details are never shared. To promote the agency, we may use your stage name and photos you have approved: it's written in black and white in the contract.</p>
       <p>If you want to stay anonymous, we help you do it: no face, no recognisable tattoos, blocked countries, a username unrelated to your other accounts.</p>
       <p>If you leave, we delete your content and documents from our folders and confirm it in writing.</p>
     </div>
@@ -178,7 +178,7 @@ FAQ = hero("04 / FAQ", "The questions<br>we <em>actually get</em>.",
  ("How do I stop if it's not working for me?",
   "Send us a written message (by email). There is no notice period for you: that message is enough. We hand back all your access, change passwords with you and delete your files on our side. No hidden penalties. If we are the ones ending it, we keep managing your account for 30 days so you have time to get organised."),
  ("Can I stay anonymous?",
-  "Yes. Lots of creators never show their face. We adapt the strategy: framing, username, blocking countries or regions, socials kept apart from your personal life. This site never mentions a creator without written consent."),
+  "Yes. Lots of creators never show their face. We adapt the strategy: framing, username, blocking countries or regions, socials kept apart from your personal life. Your real name is never used: to promote ourselves, we only use your stage name and photos you have approved."),
  ("Who has access to my account?",
   "You, first and always. Then only the team members working on it, and you know who they are. You can cut anyone's access at any time."),
  ("How do I get paid?",

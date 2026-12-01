@@ -158,7 +158,7 @@ METHODE = hero("03 / Comment on travaille", "Du premier échange<br>au <em>premi
     <div class="reveal"><p class="kicker">La confidentialité</p></div>
     <div class="prose reveal">
       <h2>Ton vrai nom ne circule pas.</h2>
-      <p>Seules les personnes qui travaillent sur ton compte connaissent ton identité. Elles signent un engagement de confidentialité. On ne parle jamais de toi à d'autres créatrices, et on ne t'affiche pas sur ce site sans ton accord écrit.</p>
+      <p>Seules les personnes qui travaillent sur ton compte connaissent ton identité. Elles signent un engagement de confidentialité. Ton vrai nom et tes infos perso ne sont jamais partagés. Pour la promotion de l'agence, on peut utiliser ton pseudo et des photos que tu as approuvées : c'est écrit noir sur blanc dans le contrat.</p>
       <p>Si tu veux rester anonyme, on t'aide à le rester : pas de visage, pas de tatouages reconnaissables, blocage de certains pays, pseudo différent de tes autres comptes.</p>
       <p>Si tu pars, on supprime tes contenus et tes documents de nos dossiers, et on te le confirme par écrit.</p>
     </div>
@@ -178,7 +178,7 @@ FAQ = hero("04 / FAQ", "Les questions<br>qu'on nous <em>pose vraiment</em>.",
  ("Comment j'arrête si ça ne me convient plus ?",
   "Tu nous envoies un message écrit (par mail). Tu n'as aucun préavis à respecter : ce message suffit. On te rend tous tes accès, on change les mots de passe avec toi et on supprime tes fichiers chez nous. Pas de pénalité cachée. Si c'est nous qui arrêtons, on continue de gérer ton compte pendant 30 jours pour te laisser le temps de t'organiser."),
  ("Je peux rester anonyme ?",
-  "Oui. Beaucoup de créatrices ne montrent jamais leur visage. On adapte la stratégie : cadrages, pseudo, blocage de pays ou de régions, réseaux séparés de ta vie perso. Ce site ne mentionne aucune créatrice sans accord écrit."),
+  "Oui. Beaucoup de créatrices ne montrent jamais leur visage. On adapte la stratégie : cadrages, pseudo, blocage de pays ou de régions, réseaux séparés de ta vie perso. Ton vrai nom n'est jamais utilisé : pour notre propre promotion, on se sert seulement de ton pseudo et de photos que tu as approuvées."),
  ("Qui a accès à mon compte ?",
   "Toi d'abord, toujours. Ensuite uniquement les personnes de l'équipe qui bossent dessus, et tu sais qui elles sont. Tu peux couper un accès à tout moment."),
  ("Comment je suis payée ?",

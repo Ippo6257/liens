@@ -158,7 +158,7 @@ METHODE = hero("03 / Cómo trabajamos", "De la primera charla<br>al <em>primer m
     <div class="reveal"><p class="kicker">La confidencialidad</p></div>
     <div class="prose reveal">
       <h2>Tu nombre real no circula.</h2>
-      <p>Solo las personas que trabajan en tu cuenta conocen tu identidad. Firman un compromiso de confidencialidad. Nunca hablamos de ti con otras creadoras y nunca te mostramos en esta web sin tu permiso por escrito.</p>
+      <p>Solo las personas que trabajan en tu cuenta conocen tu identidad. Firman un compromiso de confidencialidad. Tu nombre real y tus datos personales nunca se comparten. Para promocionar la agencia, podemos usar tu nombre artístico y fotos que hayas aprobado: está escrito tal cual en el contrato.</p>
       <p>Si quieres seguir en el anonimato, te ayudamos: sin cara, sin tatuajes reconocibles, países bloqueados, un nombre de usuario distinto al de tus otras cuentas.</p>
       <p>Si te vas, borramos tu contenido y tus documentos de nuestras carpetas y te lo confirmamos por escrito.</p>
     </div>
@@ -178,7 +178,7 @@ FAQ = hero("04 / FAQ", "Las preguntas<br>que <em>de verdad</em> nos hacen.",
  ("¿Cómo lo dejo si no me convence?",
   "Nos mandas un mensaje por escrito (por email). No tienes que respetar ningún preaviso: ese mensaje basta. Te devolvemos todos tus accesos, cambiamos las contraseñas contigo y borramos tus archivos de nuestro lado. Sin penalizaciones ocultas. Si somos nosotros quienes lo dejamos, seguimos gestionando tu cuenta durante 30 días para que tengas tiempo de organizarte."),
  ("¿Puedo seguir siendo anónima?",
-  "Sí. Muchas creadoras nunca enseñan la cara. Adaptamos la estrategia: encuadres, nombre de usuario, bloqueo de países o regiones, redes separadas de tu vida personal. Esta web no menciona a ninguna creadora sin su permiso por escrito."),
+  "Sí. Muchas creadoras nunca enseñan la cara. Adaptamos la estrategia: encuadres, nombre de usuario, bloqueo de países o regiones, redes separadas de tu vida personal. Tu nombre real nunca se usa: para nuestra propia promoción solo usamos tu nombre artístico y fotos que hayas aprobado."),
  ("¿Quién tiene acceso a mi cuenta?",
   "Tú, primero y siempre. Después, solo las personas del equipo que trabajan en ella, y sabes quiénes son. Puedes quitar un acceso en cualquier momento."),
  ("¿Cómo cobro?",
