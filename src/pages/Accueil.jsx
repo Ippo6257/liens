@@ -6,24 +6,17 @@ import Simulateur from '../composants/Simulateur.jsx'
 import { useProgression } from '../defilement.js'
 import { useTextes } from '../langue.js'
 
-// Ordinateur : l'ouverture reste en place pendant que les tâches glissent. Téléphone : elles glissent en passant.
-const avancementPartage = (r, h) => {
-  if (window.innerWidth >= 960 && r.height > h + 40) return -r.top / (r.height - h)
-  const depart = Math.max(0, window.scrollY + r.bottom - h * 1.15)
-  return (window.scrollY - depart) / (h * 0.5)
-}
+// Le bloc bleu nuit s'élargit jusqu'aux bords en montant à l'écran
 const avancementBloc = (r, h) => (h - r.top) / (h * 0.7)
 
 export default function Accueil() {
   const { accueil: a } = useTextes()
-  const ouverture = useRef(null)
   const compte = useRef(null)
-  useProgression(ouverture, avancementPartage)
   useProgression(compte, avancementBloc)
 
   return (
     <>
-      <section className="ouverture" ref={ouverture}>
+      <section className="ouverture">
         <div className="cadre">
           <div className="ouverture-texte">
             <p className="metier">{a.surtitre}</p>

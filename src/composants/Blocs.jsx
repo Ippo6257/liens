@@ -13,7 +13,7 @@ export function Apparait({ as: Balise = 'div', className = '', rang = 0, style, 
     setEtat('attente')
     const obs = new IntersectionObserver(([e]) => {
       if (e.isIntersecting) { setEtat('attente la'); obs.disconnect() }
-    }, { rootMargin: '0px 0px -12% 0px' })
+    }, { rootMargin: '0px 0px -4% 0px' })
     obs.observe(el)
     return () => obs.disconnect()
   }, [])
