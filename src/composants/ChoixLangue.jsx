@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import config from '../config.js'
+import { bloquerDefilement } from '../defilement.js'
 import { LANGUES, NOMS_LANGUES, lireChoix, retenirChoix, useTextes } from '../langue.js'
 
 // Écran affiché à la première visite. Ensuite, l'accueil s'ouvre dans la langue choisie.
@@ -19,9 +20,9 @@ export default function ChoixLangue({ page }) {
 
   useEffect(() => {
     if (!visible) return
-    document.body.style.overflow = 'hidden'
+    bloquerDefilement(true)
     premierBouton.current?.focus()
-    return () => { document.body.style.overflow = '' }
+    return () => bloquerDefilement(false)
   }, [visible])
 
   if (!visible) return null
@@ -35,7 +36,7 @@ export default function ChoixLangue({ page }) {
         <div className="choix-boutons">
           {LANGUES.map((l, i) => (
             <Link key={l.code} ref={i === 0 ? premierBouton : undefined} to={l.chemins[page]} lang={l.code}
-              className={l === t ? 'btn' : 'btn btn-ghost'} onClick={() => choisir(l.code)}>{NOMS_LANGUES[l.code]}</Link>
+              className="bouton" onClick={() => choisir(l.code)}>{NOMS_LANGUES[l.code]}</Link>
           ))}
         </div>
       </div>

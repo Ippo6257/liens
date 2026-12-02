@@ -37,6 +37,11 @@ for (const { textes: t, page, chemin } of ROUTES) {
   writeFileSync(fichier, html)
 }
 
+// Page de l'équipe : hors du plan du site et cachée aux moteurs de recherche
+writeFileSync('dist/gestion.html', modele
+  .replace('<!--entete-->', () => `<title>Gestion · ${echapper(config.nom)}</title>\n  <meta name="robots" content="noindex, nofollow">`)
+  .replace('<!--page-->', () => rendre('/gestion')))
+
 writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${ROUTES.map(({ textes, page }) => `  <url>
@@ -47,4 +52,4 @@ ${versions(page).map(([code, url]) => `    <xhtml:link rel="alternate" hreflang=
 `)
 
 rmSync('.ssr', { recursive: true })
-console.log(`${ROUTES.length} pages écrites dans dist/`)
+console.log(`${ROUTES.length + 1} pages écrites dans dist/`)

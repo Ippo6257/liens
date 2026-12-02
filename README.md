@@ -22,7 +22,9 @@ npm run publier    # compiler et mettre en ligne (branche gh-pages)
 | Liste des pages | `src/routes.jsx` |
 | Mise en page d'une page | `src/pages/` |
 | En-tête, pied de page, blocs communs | `src/composants/` |
-| Couleurs et styles | `src/styles/style.css` |
+| Couleurs, styles et animations | `src/styles/style.css` |
+| Défilement fluide | `src/defilement.js` |
+| Part de la plateforme et commission du curseur | `src/composants/Simulateur.jsx` |
 | Logo, images, icônes | `public/` |
 
 ## Ajouter une page
@@ -30,9 +32,14 @@ npm run publier    # compiler et mettre en ligne (branche gh-pages)
 1. Crée son composant dans `src/pages/`.
 2. Ajoute-le dans `PAGES`, dans `src/routes.jsx`.
 3. Dans les trois fichiers de textes, ajoute son adresse dans `chemins`, son titre dans `meta` et ses textes.
-4. Pour l'afficher dans le menu, ajoute son nom dans `menu` (textes) et dans `ORDRE_MENU` (`src/composants/Gabarit.jsx`).
+4. Pour l'afficher dans le menu, ajoute son nom dans `menu` et `menuCourt` (textes) et dans `ORDRE_MENU` (`src/composants/Gabarit.jsx`).
 
 Le plan du site pour Google se met à jour tout seul.
+
+## Page de gestion
+
+`/gestion` regroupe les raccourcis de l'équipe (réponses aux formulaires, mail). Elle n'est liée nulle part
+et ne contient aucune donnée : les réponses restent chez Google, derrière la connexion du compte.
 
 ## Pages de liens (`public/l/`)
 

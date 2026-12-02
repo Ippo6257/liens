@@ -50,10 +50,19 @@ export default {
     faq: "FAQ",
     candidater: "Candidater",
   },
+  // Noms courts, pour la barre du bas sur téléphone
+  menuCourt: {
+    accueil: "Accueil",
+    services: "Services",
+    methode: "Étapes",
+    faq: "FAQ",
+    candidater: "Candidater",
+  },
   interface: {
+    ensuite: "Ensuite",
+    choisirLangue: "Choisir la langue",
+    pages: "Pages du site",
     allerAuContenu: "Aller au contenu",
-    ouvrir: "Menu",
-    fermer: "Fermer",
     menuPrincipal: "Menu principal",
     notePied: "On répond nous-mêmes. Pas de robot, pas de standard.",
     contact: "Contact",
@@ -69,50 +78,64 @@ export default {
     texte: "Tu remplis le formulaire, on te recontacte par appel ou par message, comme tu préfères. Si ça ne colle pas, on te le dit franchement.",
     bouton: "Candidater",
   },
+  simulateur: {
+    question: "Tes abonnés dépensent",
+    toi: "Il te reste",
+    nous: "Notre part",
+    plateforme: "La plateforme",
+    precision: "Un exemple de calcul, pas une promesse de revenus.",
+  },
   accueil: {
     surtitre: "Gestion de créatrices",
     titre: <>Tu crées.<br /><em>On gère</em> le reste.</>,
     intro: "On s'occupe de ton compte OnlyFans, de tes réseaux et de tes messages. Toi, tu fais le contenu, et tu gardes la main sur tout.",
     bouton: "Candidater",
     petit: "Quelques minutes. On répond à tout le monde.",
-    raccourcis: [
-      {
-        page: "services",
-        titre: "Ce qu'on fait",
-        texte: "Compte, réseaux, messages",
-      },
-      {
-        page: "methode",
-        titre: "Comment on travaille",
-        texte: "Les étapes et la commission",
-      },
-      {
-        page: "faq",
-        titre: "Questions fréquentes",
-        texte: "Contrat, paiements, anonymat",
-      },
-      {
-        page: "candidater",
-        titre: "Candidater",
-        texte: "Quelques minutes",
-      },
-    ],
+    partage: {
+      titre: "Qui fait quoi",
+      toi: "Toi",
+      nous: "Nous",
+      taches: [
+        { texte: "Tourner tes photos et vidéos", qui: "toi" },
+        { texte: "Écrire les légendes", qui: "nous" },
+        { texte: "Publier au bon moment", qui: "nous" },
+        { texte: "Fixer tes limites", qui: "toi" },
+        { texte: "Régler les prix et les promos", qui: "nous" },
+        { texte: "Répondre aux abonnés", qui: "nous" },
+        { texte: "Valider avant publication", qui: "toi" },
+        { texte: "Suivre ce qui marche", qui: "nous" },
+      ],
+    },
+    essentiel: {
+      titre: "Le contrat, en clair",
+      faits: [
+        { valeur: "40 %", texte: "notre part, sur ce que tu touches après la plateforme" },
+        { valeur: "0 €", texte: "à payer avant de commencer" },
+        { valeur: "3 mois", texte: "renouvelables, le premier sert de test" },
+        { valeur: "1 mail", texte: "suffit pour arrêter, sans préavis" },
+      ],
+    },
+    argent: {
+      titre: <>Tu gagnes, <em>on gagne</em>.</>,
+      texte: "Bouge le curseur pour voir comment se partage ce que tes abonnés dépensent.",
+      lien: "La commission en détail",
+    },
     metiers: {
-      surtitre: "01 / Ce qu'on prend en charge",
+      surtitre: "Ce qu'on prend en charge",
       titre: <>Trois métiers,<br />une seule équipe.</>,
       liste: [
         {
-          lettre: "A",
+          id: "compte",
           titre: "Le compte",
           texte: "Prix, abonnements, contenus payants, calendrier de publication. On s'en occupe chaque semaine et tu vois tout.",
         },
         {
-          lettre: "B",
+          id: "reseaux",
           titre: "Les réseaux",
           texte: "Instagram, TikTok, X, Reddit. On prépare les idées, les légendes et le planning. Tu valides avant que ça parte.",
         },
         {
-          lettre: "C",
+          id: "messages",
           titre: "Les messages",
           texte: "Une personne formée répond à tes abonnés selon tes règles. C'est souvent là que se joue la plus grosse partie des revenus.",
         },
@@ -120,7 +143,7 @@ export default {
       lien: "Le détail, service par service",
     },
     pourQui: {
-      surtitre: "02 / Pour qui",
+      surtitre: "Pour qui",
       note: "Si tu te reconnais dans au moins un des cas, on devrait se parler.",
       titre: <>Pour les créatrices qui veulent <em>déléguer</em>.</>,
       paragraphes: [
@@ -130,7 +153,7 @@ export default {
       ],
     },
     compte: {
-      surtitre: "03 / Ce qu'on ne fera jamais",
+      surtitre: "Ce qu'on ne fera jamais",
       titre: <>Ton compte reste <em>à toi</em>.</>,
       paragraphes: [
         "Le compte est à ton nom et l'argent arrive sur ton compte bancaire, pas sur le nôtre. On te facture notre commission ensuite.",
@@ -140,13 +163,14 @@ export default {
     },
   },
   services: {
-    surtitre: "02 / Services",
+    surtitre: "Services",
     titre: <>Ce qu'on fait,<br /><em>concrètement</em>.</>,
     intro: "Pas de formule magique. Voilà ce qui se passe chaque semaine quand tu bosses avec nous, et ce qu'on attend de toi en retour.",
     ceQueTuFais: "Ce que tu fais",
     ceQuonFait: "Ce qu'on fait",
     liste: [
       {
+        id: "compte",
         numero: "01",
         titre: "Gestion du compte",
         intro: "On fait tourner ton compte comme une petite boutique : ce qui est en vitrine, ce qui est payant, à quel prix, et quand.",
@@ -155,6 +179,7 @@ export default {
         note: "Un point écrit chaque lundi, lisible en deux minutes.",
       },
       {
+        id: "reseaux",
         numero: "02",
         titre: "Stratégie réseaux sociaux",
         intro: "Les réseaux servent à faire venir du monde, sans te faire bannir. Chaque plateforme a ses règles, on les connaît et on les respecte.",
@@ -163,6 +188,7 @@ export default {
         note: "Si une idée ne te ressemble pas, tu dis non. Point.",
       },
       {
+        id: "messages",
         numero: "03",
         titre: "Chatting",
         intro: "Une personne de l'équipe répond à tes abonnés en ton nom. Avant de commencer, on écrit ensemble un guide : ton ton, tes limites, ce que tu vends et ce que tu ne vends pas.",
@@ -181,7 +207,7 @@ export default {
     },
   },
   methode: {
-    surtitre: "03 / Comment on travaille",
+    surtitre: "Comment on travaille",
     titre: <>Du premier échange<br />au <em>premier mois</em>.</>,
     intro: "Tu sais à chaque étape ce qui se passe, ce que ça te coûte et comment arrêter si ça ne te va pas.",
     etapesTitre: "Les étapes",
@@ -235,28 +261,6 @@ export default {
       note: "La question que tout le monde se pose. Autant y répondre clairement.",
       titre: <>On gagne de l'argent <em>quand tu en gagnes</em>.</>,
       intro: <>On prend <strong>40 %</strong> de ce que tu touches réellement, c'est-à-dire après la part que garde la plateforme (20 % sur OnlyFans). Pas de frais d'entrée, pas d'abonnement à nous payer.</>,
-      calcul: [
-        {
-          libelle: "Tes abonnés dépensent",
-          montant: "100 €",
-        },
-        {
-          libelle: "La plateforme garde",
-          montant: "20 €",
-        },
-        {
-          libelle: "Tu touches",
-          montant: "80 €",
-        },
-        {
-          libelle: "Notre part (40 %)",
-          montant: <><b>32 €</b></>,
-        },
-        {
-          libelle: "Il te reste",
-          montant: "48 €",
-        },
-      ],
       suite: [
         "L'argent arrive sur ton compte bancaire. On t'envoie une facture au début de chaque mois avec le détail du calcul, et tu peux vérifier chaque ligne dans ton tableau de bord.",
         "Le pourcentage est le même pour tout le monde au même niveau de service. Si on te propose autre chose, c'est écrit dans le contrat.",
@@ -273,9 +277,14 @@ export default {
     },
   },
   faq: {
-    surtitre: "04 / FAQ",
+    surtitre: "FAQ",
     titre: <>Les questions<br />qu'on nous <em>pose vraiment</em>.</>,
     intro: "Si la tienne n'y est pas, écris-nous. On répond nous-mêmes.",
+    groupes: [
+      { titre: "Le contrat", questions: [0, 1, 2] },
+      { titre: "L'argent", questions: [5, 7] },
+      { titre: "Ta vie privée et ton compte", questions: [3, 4, 6] },
+    ],
     questions: [
       {
         question: "Est-ce que je dois signer un contrat ?",
@@ -312,12 +321,20 @@ export default {
     ],
   },
   candidater: {
-    surtitre: "05 / Candidater",
+    surtitre: "Candidater",
     titre: <>Parle-nous<br />de <em>toi</em>.</>,
     intro: "Quelques questions, quelques minutes. On lit chaque réponse et on te recontacte, même si c'est pour dire non.",
     age: "Tu dois avoir 18 ans ou plus pour candidater.",
     donnees: <>Tes réponses servent uniquement à étudier ta candidature. <Lien vers="legal" ancre="confidentialite">Ce qu'on en fait</Lien>.</>,
     ecrire: <>Tu préfères écrire ? <LienInstagram>Instagram</LienInstagram> ou <LienEmail>mail</LienEmail>.</>,
+    suite: {
+      titre: "Et après ?",
+      etapes: [
+        "On lit ta candidature.",
+        "On te recontacte par appel ou par message, comme tu préfères.",
+        "Tu décides. Tu n'es engagée à rien avant le contrat.",
+      ],
+    },
     titreFormulaire: "Formulaire de candidature",
     bientot: <><strong>Le formulaire arrive bientôt.</strong></>,
     enAttendant: <>En attendant, écris-nous à <LienEmail /> ou sur Instagram (<LienInstagram />).</>,

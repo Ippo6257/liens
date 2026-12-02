@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { Lien } from './Liens.jsx'
 import { useTextes } from '../langue.js'
 
-// Apparition douce : seuls les blocs encore sous l'écran sont animés
-export function Apparait({ as: Balise = 'div', className = '', ...reste }) {
+// Apparition au scroll. Seuls les blocs encore sous l'écran sont animés : rien ne clignote au chargement.
+// « rang » décale légèrement les éléments d'une même liste.
+export function Apparait({ as: Balise = 'div', className = '', rang = 0, style, ...reste }) {
   const ref = useRef(null)
   const [etat, setEtat] = useState('')
   useEffect(() => {
@@ -11,75 +12,77 @@ export function Apparait({ as: Balise = 'div', className = '', ...reste }) {
     if (!('IntersectionObserver' in window) || el.getBoundingClientRect().top < window.innerHeight) return
     setEtat('attente')
     const obs = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) { setEtat('attente is-in'); obs.disconnect() }
-    }, { rootMargin: '0px 0px -8% 0px' })
+      if (e.isIntersecting) { setEtat('attente la'); obs.disconnect() }
+    }, { rootMargin: '0px 0px -12% 0px' })
     obs.observe(el)
     return () => obs.disconnect()
   }, [])
-  return <Balise ref={ref} className={`reveal ${etat} ${className}`.replace(/\s+/g, ' ').trim()} {...reste} />
+  return <Balise ref={ref} className={`apparait ${etat} ${className}`.replace(/\s+/g, ' ').trim()} style={{ '--rang': rang, ...style }} {...reste} />
 }
 
-export function Accroche({ surtitre, titre, intro, children }) {
+// Haut des pages intérieures
+export function Accroche({ titre, intro }) {
   return (
-    <section className="hero">
-      <div className="wrap"><div className="inner">
-        <p className="kicker">{surtitre}</p>
+    <section className="tete">
+      <div className="cadre">
         <h1>{titre}</h1>
-        <p className="lead">{intro}</p>
-        {children}
-      </div></div>
+        <p className="chapo">{intro}</p>
+      </div>
     </section>
   )
 }
 
 export const Paragraphes = ({ textes }) => textes.map((p, i) => <p key={i}>{p}</p>)
 
-// Section en deux colonnes : repère à gauche, texte à droite
-export function Section({ surtitre, note, titre, sombre, id, children }) {
+export function Section({ titre, sombre, id, children }) {
   return (
-    <section className={sombre ? 'section sombre' : 'section'} id={id}>
-      <div className="wrap cols">
-        <Apparait>
-          <p className="kicker">{surtitre}</p>
-          {note && <p className="note">{note}</p>}
-        </Apparait>
-        <Apparait className="prose">
-          <h2>{titre}</h2>
-          {children}
-        </Apparait>
+    <section className={sombre ? 'section nuit' : 'section'} id={id}>
+      <div className="cadre deux">
+        <Apparait as="h2">{titre}</Apparait>
+        <Apparait className="texte" rang={1}>{children}</Apparait>
       </div>
     </section>
   )
 }
 
-// Une ligne de la liste « services » ou « étapes ». Sur téléphone, on touche le titre pour l'ouvrir.
-export function LignePliable({ numero, titre, sousTitre, children }) {
-  const [ouvert, setOuvert] = useState(false)
+// Titre qu'on touche pour ouvrir le texte. Avec « telephone », il reste toujours ouvert sur ordinateur.
+// « vise » l'ouvre quand un lien pointe dessus.
+export function Pliable({ titre, apres, ouvertAuDepart = false, vise = false, telephone = false, niveau: Titre = 'h3', children }) {
+  const [ouvert, setOuvert] = useState(ouvertAuDepart)
+  const id = useId()
+  useEffect(() => { if (vise) setOuvert(true) }, [vise])
   return (
-    <Apparait as="li" className={ouvert ? 'row ouvert' : 'row'}>
-      <button type="button" className="row-titre" aria-expanded={ouvert} onClick={() => setOuvert(!ouvert)}>
-        <span className="row-num">{numero}</span><span className="titre">{titre}</span>
-      </button>
-      <span className="row-num">{numero}</span>
-      <div className="side"><h3>{titre}</h3>{sousTitre}</div>
-      <div className="detail">
-        {children}
-        <div className="detail-tel">{sousTitre}</div>
-      </div>
-    </Apparait>
+    <div className={`pliable${ouvert ? ' ouvert' : ''}${telephone ? ' tel' : ''}`}>
+      <Titre className="pliable-titre">
+        <button type="button" aria-expanded={ouvert} aria-controls={id} onClick={() => setOuvert(!ouvert)}>
+          <span>{titre}</span>{apres && <small>{apres}</small>}<i aria-hidden="true" />
+        </button>
+        {telephone && <span className="fixe">{titre}{apres && <small>{apres}</small>}</span>}
+      </Titre>
+      <div className="pliable-corps" id={id}><div>{children}</div></div>
+    </div>
   )
 }
 
-export function Fin() {
-  const { fin } = useTextes()
+// Bas de page : candidater, ou continuer vers la page suivante
+export function Fin({ suivante }) {
+  const { fin, interface: ui, menu } = useTextes()
   return (
     <section className="fin">
-      <Apparait className="wrap">
-        <p className="kicker">{fin.surtitre}</p>
-        <h2>{fin.titre}</h2>
-        <p className="lead">{fin.texte}</p>
-        <p><Lien vers="candidater" className="btn" data-candidater>{fin.bouton}</Lien></p>
-      </Apparait>
+      <div className="cadre">
+        <Apparait className="fin-appel">
+          <h2>{fin.titre}</h2>
+          <div>
+            <p className="chapo">{fin.texte}</p>
+            <Lien vers="candidater" className="bouton">{fin.bouton}</Lien>
+          </div>
+        </Apparait>
+        {suivante && (
+          <Lien vers={suivante} className="suivante">
+            <span>{ui.ensuite}</span><strong>{menu[suivante]}</strong>
+          </Lien>
+        )}
+      </div>
     </section>
   )
 }

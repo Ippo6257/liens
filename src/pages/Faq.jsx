@@ -1,4 +1,4 @@
-import { Accroche, Apparait, Fin } from '../composants/Blocs.jsx'
+import { Accroche, Apparait, Fin, Pliable } from '../composants/Blocs.jsx'
 import { useTextes } from '../langue.js'
 
 export default function Faq() {
@@ -6,13 +6,17 @@ export default function Faq() {
   return (
     <>
       <Accroche {...f} />
-      <section className="section">
-        <div className="wrap faq">
-          {f.questions.map((q, i) => (
-            <Apparait as="details" key={i}>
-              <summary><span className="num">{String(i + 1).padStart(2, '0')}</span><span>{q.question}</span></summary>
-              <div className="rep"><p>{q.reponse}</p></div>
-            </Apparait>
+      <section className="section haute">
+        <div className="cadre">
+          {f.groupes.map((g, i) => (
+            <div className="faq-groupe" key={g.titre}>
+              <h2>{g.titre}</h2>
+              <Apparait>
+                {g.questions.map((n, j) => (
+                  <Pliable key={n} titre={f.questions[n].question} ouvertAuDepart={i === 0 && j === 0}><p>{f.questions[n].reponse}</p></Pliable>
+                ))}
+              </Apparait>
+            </div>
           ))}
         </div>
       </section>

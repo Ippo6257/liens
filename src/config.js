@@ -12,5 +12,8 @@ export default {
   // Le formulaire de candidature, avec la langue déjà cochée selon la version du site.
   formulaire: "https://docs.google.com/forms/d/e/1FAIpQLSe8KxO4-4EfXHSpnxNVrKrlkvZNwj8MbjEyu7M12meMajxllw/viewform?usp=pp_url&entry.1032565187=Fran%C3%A7ais",
   formulaire_en: "https://docs.google.com/forms/d/e/1FAIpQLSe8KxO4-4EfXHSpnxNVrKrlkvZNwj8MbjEyu7M12meMajxllw/viewform?usp=pp_url&entry.1032565187=English",
-  formulaire_es: "https://docs.google.com/forms/d/e/1FAIpQLSe8KxO4-4EfXHSpnxNVrKrlkvZNwj8MbjEyu7M12meMajxllw/viewform?usp=pp_url&entry.1032565187=Espa%C3%B1ol"
-};
+  formulaire_es: "https://docs.google.com/forms/d/e/1FAIpQLSe8KxO4-4EfXHSpnxNVrKrlkvZNwj8MbjEyu7M12meMajxllw/viewform?usp=pp_url&entry.1032565187=Espa%C3%B1ol",
+
+  // Formulaire ouvert depuis la page /gestion (seul le compte Google de l'agence voit les réponses)
+  candidatures: "1NX1Rue_AEFh8Z2ekSjKGBj-cZrv_HmXFPlfjcdwYD2A"
+}

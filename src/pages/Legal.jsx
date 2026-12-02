@@ -7,19 +7,19 @@ export default function Legal() {
   return (
     <>
       <Accroche {...l} />
-      <section className="section">
-        <div className="wrap cols">
-          <div><p className="note">{l.miseAJour}</p></div>
-          <div className="prose legal">
-            {l.blocs.map((bloc, i) => (
-              <div className="bloc" key={i}>
-                <h2 id={bloc.id && ancres[bloc.id]}>{bloc.titre}</h2>
+      <section className="section haute">
+        <div className="cadre legal">
+          <p className="date">{l.miseAJour}</p>
+          {l.blocs.map((bloc, i) => (
+            <div className="deux" key={i}>
+              <h2 id={bloc.id && ancres[bloc.id]}>{bloc.titre}</h2>
+              <div className="texte">
                 <Paragraphes textes={bloc.paragraphes} />
                 {bloc.parties.map((p, j) => <div key={j}><h3>{p.titre}</h3><Paragraphes textes={p.paragraphes} /></div>)}
               </div>
-            ))}
-            {l.note && <p className="note">{l.note}</p>}
-          </div>
+            </div>
+          ))}
+          {l.note && <p className="date">{l.note}</p>}
         </div>
       </section>
     </>

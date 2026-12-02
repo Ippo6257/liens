@@ -50,10 +50,19 @@ export default {
     faq: "FAQ",
     candidater: "Candidatura",
   },
+  // Noms courts, pour la barre du bas sur téléphone
+  menuCourt: {
+    accueil: "Inicio",
+    services: "Servicios",
+    methode: "Pasos",
+    faq: "FAQ",
+    candidater: "Candidatura",
+  },
   interface: {
+    ensuite: "Siguiente",
+    choisirLangue: "Elegir idioma",
+    pages: "Páginas del sitio",
     allerAuContenu: "Ir al contenido",
-    ouvrir: "Menú",
-    fermer: "Cerrar",
     menuPrincipal: "Menú principal",
     notePied: "Respondemos nosotros. Sin bots, sin centralita.",
     contact: "Contacto",
@@ -69,50 +78,64 @@ export default {
     texte: "Rellenas el formulario y te contactamos por llamada o por mensaje, como prefieras. Si no encaja, te lo decimos sin rodeos.",
     bouton: "Enviar candidatura",
   },
+  simulateur: {
+    question: "Tus fans gastan",
+    toi: "Te quedas con",
+    nous: "Nuestra parte",
+    plateforme: "La plataforma",
+    precision: "Un ejemplo de cálculo, no una promesa de ingresos.",
+  },
   accueil: {
     surtitre: "Gestión de creadoras",
     titre: <>Tú creas.<br /><em>Nosotros</em>, el resto.</>,
     intro: "Nos ocupamos de tu cuenta de OnlyFans, de tus redes y de tus mensajes. Tú haces el contenido y sigues teniendo el control de todo.",
     bouton: "Enviar candidatura",
     petit: "Unos minutos. Respondemos a todo el mundo.",
-    raccourcis: [
-      {
-        page: "services",
-        titre: "Lo que hacemos",
-        texte: "Cuenta, redes, mensajes",
-      },
-      {
-        page: "methode",
-        titre: "Cómo trabajamos",
-        texte: "Los pasos y la comisión",
-      },
-      {
-        page: "faq",
-        titre: "Preguntas frecuentes",
-        texte: "Contrato, pagos, anonimato",
-      },
-      {
-        page: "candidater",
-        titre: "Candidatura",
-        texte: "Unos minutos",
-      },
-    ],
+    partage: {
+      titre: "Quién hace qué",
+      toi: "Tú",
+      nous: "Nosotros",
+      taches: [
+        { texte: "Hacer tus fotos y vídeos", qui: "toi" },
+        { texte: "Escribir los textos", qui: "nous" },
+        { texte: "Publicar en el buen momento", qui: "nous" },
+        { texte: "Fijar tus límites", qui: "toi" },
+        { texte: "Ajustar precios y promociones", qui: "nous" },
+        { texte: "Responder a tus fans", qui: "nous" },
+        { texte: "Aprobar antes de publicar", qui: "toi" },
+        { texte: "Seguir lo que funciona", qui: "nous" },
+      ],
+    },
+    essentiel: {
+      titre: "El contrato, en claro",
+      faits: [
+        { valeur: "40 %", texte: "nuestra parte de lo que cobras tras la plataforma" },
+        { valeur: "0 €", texte: "que pagar antes de empezar" },
+        { valeur: "3 meses", texte: "renovables, el primero sirve de prueba" },
+        { valeur: "1 email", texte: "basta para dejarlo, sin preaviso" },
+      ],
+    },
+    argent: {
+      titre: <>Tú ganas, <em>nosotros ganamos</em>.</>,
+      texte: "Mueve el cursor para ver cómo se reparte lo que gastan tus fans.",
+      lien: "La comisión en detalle",
+    },
     metiers: {
-      surtitre: "01 / De qué nos encargamos",
+      surtitre: "De qué nos encargamos",
       titre: <>Tres oficios,<br />un solo equipo.</>,
       liste: [
         {
-          lettre: "A",
+          id: "compte",
           titre: "La cuenta",
           texte: "Precios, suscripciones, contenido de pago, calendario de publicación. Lo llevamos cada semana y tú lo ves todo.",
         },
         {
-          lettre: "B",
+          id: "reseaux",
           titre: "Las redes",
           texte: "Instagram, TikTok, X, Reddit. Preparamos las ideas, los textos y el calendario. Tú lo validas antes de que salga.",
         },
         {
-          lettre: "C",
+          id: "messages",
           titre: "Los mensajes",
           texte: "Una persona formada responde a tus fans según tus reglas. Muchas veces es ahí donde está la mayor parte de los ingresos.",
         },
@@ -120,7 +143,7 @@ export default {
       lien: "El detalle, servicio por servicio",
     },
     pourQui: {
-      surtitre: "02 / Para quién",
+      surtitre: "Para quién",
       note: "Si te ves en alguno de estos casos, deberíamos hablar.",
       titre: <>Para creadoras que quieren <em>delegar</em>.</>,
       paragraphes: [
@@ -130,7 +153,7 @@ export default {
       ],
     },
     compte: {
-      surtitre: "03 / Lo que nunca haremos",
+      surtitre: "Lo que nunca haremos",
       titre: <>Tu cuenta sigue siendo <em>tuya</em>.</>,
       paragraphes: [
         "La cuenta está a tu nombre y el dinero llega a tu cuenta bancaria, no a la nuestra. Después te facturamos nuestra comisión.",
@@ -140,13 +163,14 @@ export default {
     },
   },
   services: {
-    surtitre: "02 / Servicios",
+    surtitre: "Servicios",
     titre: <>Lo que hacemos,<br /><em>en concreto</em>.</>,
     intro: "Sin fórmulas mágicas. Esto es lo que pasa cada semana cuando trabajas con nosotros, y lo que esperamos de ti a cambio.",
     ceQueTuFais: "Lo que haces tú",
     ceQuonFait: "Lo que hacemos nosotros",
     liste: [
       {
+        id: "compte",
         numero: "01",
         titre: "Gestión de la cuenta",
         intro: "Llevamos tu cuenta como una pequeña tienda: qué está en el escaparate, qué es de pago, a qué precio y cuándo.",
@@ -155,6 +179,7 @@ export default {
         note: "Un resumen por escrito cada lunes, se lee en dos minutos.",
       },
       {
+        id: "reseaux",
         numero: "02",
         titre: "Estrategia en redes sociales",
         intro: "Las redes sirven para atraer gente sin que te baneen. Cada plataforma tiene sus reglas, las conocemos y las respetamos.",
@@ -163,6 +188,7 @@ export default {
         note: "Si una idea no va contigo, dices que no. Y punto.",
       },
       {
+        id: "messages",
         numero: "03",
         titre: "Chatting",
         intro: "Una persona del equipo responde a tus fans en tu nombre. Antes de empezar escribimos juntas una guía: tu tono, tus límites, lo que vendes y lo que no.",
@@ -181,7 +207,7 @@ export default {
     },
   },
   methode: {
-    surtitre: "03 / Cómo trabajamos",
+    surtitre: "Cómo trabajamos",
     titre: <>De la primera charla<br />al <em>primer mes</em>.</>,
     intro: "En cada paso sabes qué pasa, cuánto te cuesta y cómo parar si no te convence.",
     etapesTitre: "Los pasos",
@@ -235,28 +261,6 @@ export default {
       note: "La pregunta que se hace todo el mundo. Mejor responderla claro.",
       titre: <>Ganamos dinero <em>cuando tú ganas</em>.</>,
       intro: <>Nos quedamos con un <strong>40 %</strong> de lo que cobras de verdad, es decir, después de la parte que se queda la plataforma (20 % en OnlyFans). Sin cuota de entrada ni suscripción que pagarnos.</>,
-      calcul: [
-        {
-          libelle: "Tus fans gastan",
-          montant: "100 €",
-        },
-        {
-          libelle: "La plataforma se queda",
-          montant: "20 €",
-        },
-        {
-          libelle: "Tú cobras",
-          montant: "80 €",
-        },
-        {
-          libelle: "Nuestra parte (40 %)",
-          montant: <><b>32 €</b></>,
-        },
-        {
-          libelle: "Te quedas con",
-          montant: "48 €",
-        },
-      ],
       suite: [
         "El dinero llega a tu cuenta bancaria. Te mandamos una factura a principios de cada mes con el cálculo detallado, y puedes comprobar cada línea en tu panel.",
         "El porcentaje es el mismo para todas con el mismo nivel de servicio. Si te proponemos otra cosa, está en el contrato.",
@@ -273,9 +277,14 @@ export default {
     },
   },
   faq: {
-    surtitre: "04 / FAQ",
+    surtitre: "FAQ",
     titre: <>Las preguntas<br />que <em>de verdad</em> nos hacen.</>,
     intro: "Si la tuya no está, escríbenos. Respondemos nosotros.",
+    groupes: [
+      { titre: "El contrato", questions: [0, 1, 2] },
+      { titre: "El dinero", questions: [5, 7] },
+      { titre: "Tu privacidad y tu cuenta", questions: [3, 4, 6] },
+    ],
     questions: [
       {
         question: "¿Tengo que firmar un contrato?",
@@ -312,12 +321,20 @@ export default {
     ],
   },
   candidater: {
-    surtitre: "05 / Candidatura",
+    surtitre: "Candidatura",
     titre: <>Háblanos<br />de <em>ti</em>.</>,
     intro: "Unas preguntas, unos minutos. Leemos cada respuesta y te contestamos, aunque sea para decir que no.",
     age: "Tienes que tener 18 años o más para enviar tu candidatura.",
     donnees: <>Tus respuestas solo sirven para estudiar tu candidatura. <Lien vers="legal" ancre="confidentialite">Qué hacemos con ellas</Lien>.</>,
     ecrire: <>¿Prefieres escribir? <LienInstagram>Instagram</LienInstagram> o <LienEmail>email</LienEmail>.</>,
+    suite: {
+      titre: "¿Y después?",
+      etapes: [
+        "Leemos tu candidatura.",
+        "Te contactamos por llamada o por mensaje, como prefieras.",
+        "Tú decides. No te comprometes a nada antes del contrato.",
+      ],
+    },
     titreFormulaire: "Formulario de candidatura",
     bientot: <><strong>El formulario llega pronto.</strong></>,
     enAttendant: <>Mientras tanto, escríbenos a <LienEmail /> o por Instagram (<LienInstagram />).</>,
