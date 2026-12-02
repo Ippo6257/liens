@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://onlypeak.org/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/services</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/servicios"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/methode</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/methode"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/como-trabajamos"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/faq</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/faq"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/candidater</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/candidater"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/candidatura"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/mentions-legales</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/aviso-legal"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/servicios"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/en/how-we-work</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/methode"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/como-trabajamos"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/en/faq</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/faq"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/en/apply</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/candidater"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/candidatura"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/en/legal</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/aviso-legal"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/es/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/es/servicios</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/servicios"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/es/como-trabajamos</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/methode"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/como-trabajamos"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/es/faq</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/faq"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/es/candidatura</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/candidater"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/candidatura"/>
+  </url>
+  <url>
+    <loc>https://onlypeak.org/es/aviso-legal</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onlypeak.org/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onlypeak.org/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onlypeak.org/es/aviso-legal"/>
+  </url>
+</urlset>

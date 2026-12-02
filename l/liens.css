@@ -1,0 +1,32 @@
+:root { --accent: #c9a27a; --fond: #121110; --texte: #f4efe8; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: var(--fond);
+  color: var(--texte);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.carte {
+  max-width: 26rem; margin: 0 auto; padding: 3.5rem 1.25rem 3rem;
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+}
+.photo {
+  width: 7.5rem; height: 7.5rem; border-radius: 50%; object-fit: cover;
+  border: 2px solid var(--accent); padding: 3px; background: var(--fond);
+}
+.nom {
+  font-family: "Instrument Serif", Georgia, serif; font-weight: 400;
+  font-size: 2.6rem; line-height: 1; margin: 1.1rem 0 .4rem; min-height: 1em;
+}
+.bio { margin: 0 0 2rem; opacity: .7; font-size: .95rem; min-height: 1.2em; }
+.liens { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; gap: .75rem; }
+.liens a {
+  display: block; padding: 1.05rem 1rem; border-radius: 999px;
+  border: 1px solid rgba(244, 239, 232, .35);
+  color: var(--texte); text-decoration: none; font-weight: 500;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.liens li:first-child a { background: var(--accent); border-color: var(--accent); color: var(--fond); }
+.liens a:hover, .liens a:focus-visible { background: var(--texte); color: var(--fond); border-color: var(--texte); outline: none; }
+.liens a.off { opacity: .35; pointer-events: none; }
