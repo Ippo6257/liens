@@ -1,31 +1,48 @@
 # Site
 
-Site statique (HTML, CSS, un peu de JS), sans installation : il marche tel quel sur GitHub Pages.
+Site en React, avec Vite et React Router. Chaque page est aussi écrite en HTML à la compilation,
+pour que Google, les aperçus de liens et les adresses directes marchent.
 
-## Changer le nom et les contacts
-
-Ouvre `config.js` et remplace `[NOM_AGENCE]`, `[EMAIL]`, `instagram` (pseudo sans @) et `formulaire` (lien du formulaire de candidature).
-Tout le site se met à jour tout seul.
-
-Les autres trous à combler sont marqués `[À REMPLIR]` ou `[À VALIDER]` (surlignés en jaune sur le site).
-Pour les retrouver : cherche `[À` dans les fichiers `.html`.
-
-## Langues
-
-Le site existe en français (racine), anglais (`/en/`) et espagnol (`/es/`).
-Les textes sont dans `outils/fr.py`, `outils/en.py` et `outils/es.py`. Après une modification, régénère les pages :
+## Commandes
 
 ```
-python3 outils/generer.py
+npm install        # une seule fois
+npm run dev        # voir le site pendant qu'on le modifie
+npm run build      # compiler dans dist/
+npm run publier    # compiler et mettre en ligne (branche gh-pages)
 ```
 
-## Ajouter une créatrice (pages /l/)
+## Où changer quoi
 
-1. Copie `l/_modele.html`, renomme la copie avec son prénom en minuscules, sans accent (ex : `l/sofia.html`).
+| Pour changer | Fichier |
+|---|---|
+| Nom, email, Instagram, formulaire | `src/config.js` |
+| Textes | `src/textes/fr.jsx`, `en.jsx`, `es.jsx` |
+| Adresses des pages | `chemins` en haut de chaque fichier de textes |
+| Liste des pages | `src/routes.jsx` |
+| Mise en page d'une page | `src/pages/` |
+| En-tête, pied de page, blocs communs | `src/composants/` |
+| Couleurs et styles | `src/styles/style.css` |
+| Logo, images, icônes | `public/` |
+
+## Ajouter une page
+
+1. Crée son composant dans `src/pages/`.
+2. Ajoute-le dans `PAGES`, dans `src/routes.jsx`.
+3. Dans les trois fichiers de textes, ajoute son adresse dans `chemins`, son titre dans `meta` et ses textes.
+4. Pour l'afficher dans le menu, ajoute son nom dans `menu` (textes) et dans `ORDRE_MENU` (`src/composants/Gabarit.jsx`).
+
+Le plan du site pour Google se met à jour tout seul.
+
+## Pages de liens (`public/l/`)
+
+Elles sont à part : de simples fichiers HTML, sans React ni rien du reste du site.
+
+1. Copie `public/l/_modele.html` et renomme la copie en minuscules, sans accent (ex : `sofia.html`).
 2. Dans ce fichier, remplace `Prénom` (2 fois) et `prenom` dans `data-creator="prenom"`.
-3. Mets sa photo en WebP dans `l/img/` (ex : `l/img/sofia.webp`, carrée, environ 480 px).
-4. Dans `l/creators.json`, ajoute un bloc `"sofia": { ... }` sur le modèle de `"lea"` (attention aux virgules entre les blocs).
-5. Lien à mettre en bio : `https://TON-SITE/l/sofia?src=insta` (ou `?src=tiktok`, `?src=story`...).
+3. Mets la photo en WebP dans `public/l/img/` (carrée, environ 480 px).
+4. Dans `public/l/creators.json`, ajoute un bloc sur le modèle de `"lea"` (attention aux virgules entre les blocs).
+5. Lien à mettre en bio : `/l/sofia?src=insta` (ou `?src=tiktok`, `?src=story`...).
 
-Le `src` est ajouté automatiquement à la fin de chaque bouton. Pour envoyer une source vers un autre lien
-(ex : un lien de suivi différent pour TikTok), ajoute dans le bouton : `"parSource": { "tiktok": "https://..." }`.
+Le `src` est ajouté à la fin de chaque bouton. Pour envoyer une source vers un autre lien, ajoute dans le bouton :
+`"parSource": { "tiktok": "https://..." }`.
