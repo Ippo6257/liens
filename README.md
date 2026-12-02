@@ -38,8 +38,9 @@ Le plan du site pour Google se met à jour tout seul.
 
 ## Page de gestion
 
-`/gestion` regroupe les raccourcis de l'équipe (réponses aux formulaires, mail). Elle n'est liée nulle part
-et ne contient aucune donnée : les réponses restent chez Google, derrière la connexion du compte.
+`/gestion` affiche les candidatures après connexion avec le compte Google de l'agence. Elle n'est liée nulle part.
+Les réponses vont de Google au navigateur, en lecture seule : rien n'est stocké sur le site.
+Code : `src/google.js` et `src/composants/Candidatures.jsx`. Réglages : `candidatures` et `googleClient` dans `src/config.js`.
 
 ## Pages de liens (`public/l/`)
 
