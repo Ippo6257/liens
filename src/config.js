@@ -15,5 +15,7 @@ export default {
   formulaire_es: "https://docs.google.com/forms/d/e/1FAIpQLSe8KxO4-4EfXHSpnxNVrKrlkvZNwj8MbjEyu7M12meMajxllw/viewform?usp=pp_url&entry.1032565187=Espa%C3%B1ol",
 
   // Formulaire ouvert depuis la page /gestion (seul le compte Google de l'agence voit les réponses)
-  candidatures: "1NX1Rue_AEFh8Z2ekSjKGBj-cZrv_HmXFPlfjcdwYD2A"
+  candidatures: "1NX1Rue_AEFh8Z2ekSjKGBj-cZrv_HmXFPlfjcdwYD2A",
+  // Identifiant public donné par Google pour lire les réponses dans /gestion. Vide : la page garde juste les liens.
+  googleClient: ""
 }
