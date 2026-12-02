@@ -17,5 +17,5 @@ export default {
   // Formulaire ouvert depuis la page /gestion (seul le compte Google de l'agence voit les réponses)
   candidatures: "1NX1Rue_AEFh8Z2ekSjKGBj-cZrv_HmXFPlfjcdwYD2A",
   // Identifiant public donné par Google pour lire les réponses dans /gestion. Ce n'est pas un mot de passe : il ne marche que sur onlypeak.org et pour les comptes autorisés.
-  googleClient: "22648364020234-gldbcsfl16cftjvd11o9iqpalesi1hsn.apps.googleusercontent.com"
+  googleClient: "107280325185-bueb9sqn5o2lur40fhgokel5hps4va9o.apps.googleusercontent.com"
 }
